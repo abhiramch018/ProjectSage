@@ -11,18 +11,18 @@
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🤖 **AI-Powered Chat** — Ask questions about project ideas, methodologies, and past trends using a conversational RAG pipeline
-- 📊 **Project Explorer** — Browse and filter past senior projects by domain
-- 🏷️ **Domain Filtering** — Filter insights by domains like AI/ML, Cybersecurity, IoT, Web Dev, and more
-- 🔍 **Smart Retrieval** — ChromaDB vector search retrieves the most relevant past projects for context
-- 💡 **Structured Advice** — Get project ideas, common mistakes, improvement strategies, and key observations in an organized format
-- ⚡ **Local LLM** — Runs entirely offline using Ollama (Qwen2 model) — no API keys needed
+-  **AI-Powered Chat** — Ask questions about project ideas, methodologies, and past trends using a conversational RAG pipeline
+-  **Project Explorer** — Browse and filter past senior projects by domain
+-  **Domain Filtering** — Filter insights by domains like AI/ML, Cybersecurity, IoT, Web Dev, and more
+-  **Smart Retrieval** — ChromaDB vector search retrieves the most relevant past projects for context
+-  **Structured Advice** — Get project ideas, common mistakes, improvement strategies, and key observations in an organized format
+-  **Local LLM** — Runs entirely offline using Ollama (Qwen2 model) — no API keys needed
 
 ---
 
-## 🏗️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |-------|------------|
@@ -89,7 +89,7 @@ ollama run qwen2:0.5b
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 ProjectSage/
@@ -126,7 +126,7 @@ ProjectSage/
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/amazing-feature`)
@@ -136,7 +136,7 @@ ProjectSage/
 
 ---
 
-## 📄 License
+##  License
 
 This project is open source and available under the [MIT License](LICENSE).
 
